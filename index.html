@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiffany Biggs | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="images/tifflogo.svg" alt="Tiffany Biggs Logo" />
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Tiffany Biggs</h1>
+          <p class="hero-subtitle">
+            Math teacher and front-end developer in progress. I like building clean, simple pages and making things easy to use.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View Projects</a>
+            <a href="#contact" class="btn ghost-btn">Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/portfolioimg.png" alt="Portrait of Tiffany Biggs" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <div class="about-inner">
+          <div class="about-text">
+            <p>
+              I’m an 8th grade math teacher exploring front-end development. I like taking the structure and clarity I use in the classroom and applying it to the web.
+            </p>
+            <p>
+              Right now I’m focused on HTML, CSS, and responsive layouts, with an eye toward accessibility and clean design.
+            </p>
+          </div>
+          <div class="about-skills">
+            <h3>Skills</h3>
+            <ul class="pill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Flexbox</li>
+              <li>Grid</li>
+              <li>Responsive design</li>
+              <li>Accessibility </li>
+              <li>JavaScript </li>
+              <li>Tailwind </li>
+               <li>React</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>
+              A simple, responsive portfolio page built with semantic HTML and modern CSS.
+            </p>
+            <p class="project-meta">HTML · CSS · Flexbox</p>
+          </article>
+
+          <article class="project-card">
+            <h3>Landing Page Layout</h3>
+            <p>
+              A one-page layout practicing hero sections, cards, and responsive grids.
+            </p>
+            <p class="project-meta">HTML · CSS Grid</p>
+          </article>
+
+          <article class="project-card">
+            <h3>Components Practice</h3>
+            <p>
+              A set of buttons, cards, and sections inspired by utility class styling.
+            </p>
+            <p class="project-meta">CSS · Layout</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Want to connect about teaching, tutoring, or web projects? Send a message below.
+        </p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Tiffany Biggs</p>
+      <ul class="footer-links">
+        <li><a href="#hero">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
